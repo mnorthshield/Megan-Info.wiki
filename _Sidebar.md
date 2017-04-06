@@ -1,6 +1,6 @@
 ### [Home](Home)  
 + #### [Getting Started](Section-1)  
-  - [Day 1](Section-2)  
+  - [Day 1](Section-2)
     * [Setting up workspace](Section-2)  
 + #### [Culture](Section-1)  
   - [Roles and Responsibilities](Section-2)  
